@@ -1,0 +1,4 @@
+npy/theta_0.npy filter=lfs diff=lfs merge=lfs -text
+npy/theta_1.npy filter=lfs diff=lfs merge=lfs -text
+npy/x.npy filter=lfs diff=lfs merge=lfs -text
+npy/y.npy filter=lfs diff=lfs merge=lfs -text
